@@ -1,41 +1,24 @@
-# Operational Delay & Turnaround Analysis (Python)
+[← Back to Home](/)
 
-[← Back to Home](./index.md)
+# Python Data Analytics & Data Science Projects
 
-**Live Code Repository:** [View Full Jupyter Notebook (`flight-delay-analysis.ipynb`)](https://github.com/diegojaimes0306-bit/.github.io/blob/main/flight-delay-analysis.ipynb)
+## Airline Network Operations & On-Time Performance (OTP) Lifecycle
+**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`) | **Domain:** Aviation Operations & Hub Management
 
----
-
-## 1. Business Context & Operational Objective
-In commercial airline Hub Control, minor departure deviations (`Blockoffdiff`) trigger cascading reaction delays across aircraft rotations, gate assignments, and crew schedules.
-
-Using an operational dataset of **10,470 operated commercial flights**, this end-to-end statistical and feature-engineering pipeline evaluates how departure stations, passenger loads, aircraft tails, and schedule blocks impact departure punctuality—preparing a leak-free feature matrix for predictive modeling.
+An end-to-end operational analytics case study evaluating **12,171 scheduled flights** (`12,003` operated) across **14 airports** and **51 routes** during a low-cost carrier's first 14 months of commercial expansion (`Jan 2022 – Feb 2023`).
 
 ---
 
-## 2. Statistical Methodology & Key Findings
+### Part 1: Descriptive Statistics, EDA & ML Dataset Preparation (Completed)
+* **Operational Benchmarking:** Evaluated network reliability (**98.62% Completion Factor**), commercial capacity (**80.63% average Load Factor**, **85.56% median**), and global IATA punctuality standards (**50.04% D0** strict on-time; **74.86% D15** industry standard).
+* **Dispersion & Outlier Diagnostics:** Paired histograms, boxplots, and non-parametric metrics (`Median: 0.00 min`, `IQR: 20.00 min`, `Std Dev: 65.56 min`) to separate normal turnaround performance from extreme irregular operations (IROPS) tails.
+* **Feature Engineering & ML Preparation:** Discretized departure and arrival timestamps into 60-minute hub congestion waves, audited station-level divergence across primary hubs, and exported a cleaned, structured dataset (`df_ml`) ready for statistical modeling and machine learning.
 
-### A. Data Hygiene & Leakage Prevention
-* **Operational Filtering:** Excluded canceled legs (`Canceled == True`) to isolate continuous departure deviation behavior across **10,470 valid flights** with zero missing values.
-* **Data Leakage Elimination:** Removed post-departure target-derived flags (`Delay`, `Canceled`) and principal components (`PC1`, `PC2`) from the predictor matrix (*X*) so predictive models rely strictly on pre-departure operational inputs.
-
-### B. Distribution Normalization (Yeo-Johnson & Standard Scaling)
-* Raw departure delays exhibit strong right-skewness driven by irregular operations (IROPS), weather, and ATC holds.
-* Applied **Yeo-Johnson power transformations** followed by **Z-score standardization** (mean = 0.00, std = 1.00) to stabilize variance and mitigate extreme outlier distortion prior to parametric testing and regression modeling.
-
-### C. Inferential Validation (ANOVA & 95% Confidence Intervals)
-* **One-Way ANOVA across Departure Stations:** Tested whether departure station (`Depstring`) significantly drives departure deviation (*H0*: equal mean deviation across hubs). The test yielded **F = 16.75** with **p = 6.10e-25** (*p* < 0.001), confirming statistically significant station-level operational differences.
-* **Hub Performance Benchmark (95% CI):** High-frequency hub **MDE** (*n* = 2,705) outperformed the network average with a mean scaled deviation of **-0.12**, whereas leisure/coastal stations such as **ADZ** (**+0.18**) and **SMR** (**+0.15**) showed higher positive delay pressure. **BOG** (*n* = 2,854) remained stable near the network baseline (**+0.03**) despite handling the highest flight volume.
-
-![Normalized Departure Deviation and Hub Confidence Intervals](./flight_delay_portfolio_chart.png)
+👉 **[View Part 1 Jupyter Notebook (`01_airline-otp-analytics.ipynb`)](https://github.com/diegojaimes0306-bit/diegojaimes0306-bit.github.io/blob/main/01_airline-otp-analytics.ipynb)**
 
 ---
 
-## 3. Feature Engineering Architecture (`df_entregable_ml`)
-Structured a **78-feature matrix (*X*)** paired with the normalized continuous target **`Blockoffdiff_escalado` (*y*)**:
-
-* **Continuous Predictors (1):** Standardized passenger load (`Pax_escalado_final`).
-* **One-Hot Encoded Operational Dimensions (77):**
-  * **Aircraft Tail (`Vehicleregistration`):** 6 binary features capturing tail-specific turnaround profiles.
-  * **Origin & Destination (`Depstring`, `Arrstring`):** 23 station indicators capturing airport congestion and ground-handling turnaround dynamics.
-  * **City-Pair Routes (`Route`):** 48 route-level indicators capturing sector-specific airspace and turnaround buffers.
+### Project Roadmap (Next Phases)
+* **Part 2 — Probability & Inferential Statistics *(In Progress)*:** Hypothesis testing across primary hubs and peak holiday waves, confidence intervals for turnaround delays, and probability modeling of D15 delay risk.
+* **Part 3 — Feature Scaling, Covariance & Machine Learning *(Planned)*:** Standardizing the `df_ml` feature matrix, analyzing variable covariance, and training baseline classification models to predict departure delays.
+* **Part 4 — Executive BI Dashboard *(Planned)*:** Interactive Tableau dashboard for station-level OTP monitoring and hourly wave congestion.
