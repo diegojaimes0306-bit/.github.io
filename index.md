@@ -146,7 +146,7 @@
 ## Featured Projects & Case Studies
 
 <div class="project-card">
-  <h3>1. Flight Delay Prediction & Operational Variance Analysis</h3>
+  <h3>1. Airline Network OTP & Data Science Case Study (python-projects)</h3>
   <p>End-to-end statistical and machine learning workflow analyzing historical airline departure records (<code>Blockoffdiff</code>) to isolate delay drivers, engineer operational features, and build predictive delay models.</p>
   <img src="flight_delay_portfolio_chart.png" alt="Flight Delay Analysis Chart" class="project-img">
   <div>
@@ -156,7 +156,7 @@
     <span class="tag">Aviation Analytics</span>
   </div>
   <a href="python-projects.html" class="btn-portfolio">Explore Python Projects</a>
-  <a href="https://github.com/diegojaimes0306-bit/diegojaimes0306-bit.github.io/blob/main/flight-delay-analysis.ipynb" class="btn-portfolio">View Jupyter Notebook</a>
+  <a href="https://github.com/diegojaimes0306-bit/diegojaimes0306-bit.github.io/blob/main/01_airline-otp-analytics.ipynb" class="btn-portfolio">View Jupyter Notebook</a>
 </div>
 
 <div class="project-card">
