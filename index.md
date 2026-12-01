@@ -147,7 +147,7 @@
 
 <div class="project-card">
   <h3>1. Airline Network OTP & Data Science Case Study (python-project)</h3>
-  <p>End-to-end operational analytics workflow evaluating 12,171 historical airline flights (<code>Blockoffdiff</code>) using descriptive statistics, IATA D0/D15 punctuality benchmarks, and feature engineering to prepare a clean dataset for predictive modeling.</p>
+  <p>A practical look inside airline punctuality across 12,171 flights. Using Python, I analyzed departure delays, station bottlenecks, and load factors against IATA D0/D15 standards—turning raw operational logs into a clean dataset ready for machine learning.</p>
   <img src="OTP15_monthly_flight_volume.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
   <div>
     <span class="tag">Python</span>
