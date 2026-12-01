@@ -152,7 +152,7 @@
   <div>
     <span class="tag">Python</span>
     <span class="tag">Pandas & NumPy</span>
-    <span class="tag">Statistical Modeling</span>
+    <span class="tag">Descriptive Statistics</span>
     <span class="tag">Aviation Analytics</span>
   </div>
   <a href="python-projects.html" class="btn-portfolio">Explore Project</a>
