@@ -16,4 +16,4 @@ An end-to-end operational analytics case study evaluating **12,171 scheduled fli
 
 * **Feature Engineering & ML Preparation:** Discretized departure and arrival timestamps into 60-minute hub congestion waves, audited station-level divergence across primary hubs, and exported a cleaned, structured dataset (`df_ml`) ready for statistical modeling and machine learning.
 
-👉 **[View Part 1 Jupyter Notebook (`01_airline-otp-analytics.ipynb`)](https://github.com/diegojaimes0306-bit/.github.io/blob/main/01_airline-otp-analytics.ipynb)**
+👉 **[View Part 1 Jupyter Notebook (`01_airline-otp-analytics.ipynb`)](https://github.com/diegojaimes0306-bit/python-projects/blob/main/01_airline-otp-analytics.ipynb)**
