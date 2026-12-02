@@ -128,10 +128,8 @@
   </div>
 </div>
 
-# Python Data Analytics & Data Science Projects
-
 ## Airline Network Operations & On-Time Performance (OTP) Lifecycle
-**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`) | **Domain:** Aviation Operations & Hub Management
+**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`)
 
 An end-to-end operational analytics case study evaluating **12,171 scheduled flights** (`12,003` operated) across **14 airports** and **51 routes** during a low-cost carrier's first 14 months of commercial expansion (`Jan 2022 – Feb 2023`).
 
