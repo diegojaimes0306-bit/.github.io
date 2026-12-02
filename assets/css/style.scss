@@ -76,3 +76,16 @@
 .main-content blockquote {
   border-left: 4px solid #F2AE41;
 }
+
+/* Gráficos e imágenes completos sin recortes */
+.main-content img,
+.project-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain;
+  display: block;
+  margin: 1.5rem auto;
+  border-radius: 8px;
+}
