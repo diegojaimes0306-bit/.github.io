@@ -156,7 +156,7 @@
     <span class="tag">Descriptive Statistics</span>
     <span class="tag">Aviation Analytics</span>
   </div>
-  <a href="python-projects.html" class="btn-portfolio">Explore Project</a>
+  <a href="01_airline-otp-analytics.html" class="btn-portfolio">Explore Project</a>
   <a href="https://github.com/diegojaimes0306-bit/python-projects/blob/main/01_airline-otp-analytics.ipynb" class="btn-portfolio">View Jupyter Notebook</a>
 </div>
 
