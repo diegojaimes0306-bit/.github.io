@@ -1,5 +1,8 @@
 [← Back to Home](./index.md)
 
+## Airline Network Operations & On-Time Performance (OTP) Lifecycle
+**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`)
+
 <style>
   .kpi-grid {
     display: grid;
@@ -127,9 +130,6 @@
     <span class="kpi-label">Avg Load Factor</span>
   </div>
 </div>
-
-## Airline Network Operations & On-Time Performance (OTP) Lifecycle
-**Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`)
 
 The following project is an exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using IATA punctuality standards (D0 and D15), this study separates routine turnaround variance from severe irregular operations (IROPS >60 min) and benchmarks departure performance across major stations, as shown in the visualization below.
 
