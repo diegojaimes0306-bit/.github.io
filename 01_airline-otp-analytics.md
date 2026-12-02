@@ -131,6 +131,8 @@
   </div>
 </div>
 
+---
+
 The following project is an exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using IATA punctuality standards (D0 and D15), this study separates routine turnaround variance from severe irregular operations (IROPS >60 min) and benchmarks departure performance across major stations, as shown in the visualization below.
 
 <img src="assets/images/otp_lifecycle_and_stations.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
