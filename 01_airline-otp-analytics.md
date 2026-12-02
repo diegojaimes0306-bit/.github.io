@@ -131,16 +131,16 @@
 ## Airline Network Operations & On-Time Performance (OTP) Lifecycle
 **Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`)
 
-An exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using IATA punctuality standards (D0 and D15), this study separates routine turnaround variance from severe irregular operations (IROPS >60 min) and benchmarks departure performance across major stations.
+The following project is an exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using IATA punctuality standards (D0 and D15), this study separates routine turnaround variance from severe irregular operations (IROPS >60 min) and benchmarks departure performance across major stations, as shown in the wisualization below.
 
-<img src="assets/images/otp_lifecycle_and_stations.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
+<img src="otp_lifecycle_and_stations.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
 
 ---
 
 ### What the data shows
 * **High completion, concentrated tail risk:** While completion factor reached **98.62%** and median departure delay sat at **0.0 minutes**, severe IROPS outliers pulled mean delay to **19.05 minutes** (CV: 344.13%).
 
-<img src="assets/images/Histogram Blockoffdiff.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
+<img src="assets/images/Histogram Blockoffdiff.png" alt="Histogram Blockoffdiff Chart" class="project-img">
 
 * **Dispersion & Outlier Diagnostics:** Paired histograms, boxplots, and non-parametric metrics (`Median: 0.00 min`, `IQR: 20.00 min`, `Std Dev: 65.56 min`) to separate normal turnaround performance from extreme irregular operations (IROPS) tails.
 
