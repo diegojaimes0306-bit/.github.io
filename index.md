@@ -149,7 +149,7 @@
   <h3>1. Airline Network OTP & Data Science Case Study (python-project)</h3>
   <p>How does a fast-growing airline keep flights on time?<p> 
   </p>Using Python and descriptive statistics, this analysis evaluates 12,171 flights across 14 airports to spot hub bottlenecks, benchmark IATA D0/D15 punctuality, and engineer clean operational features for delay prediction.</p>
-  <img src="OTP15_monthly_flight_volume.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
+  <img src="assets/images/OTP15_monthly_flight_volume.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
   <div>
     <span class="tag">Python</span>
     <span class="tag">Pandas & NumPy</span>
