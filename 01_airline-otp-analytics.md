@@ -131,7 +131,7 @@
 ## Airline Network Operations & On-Time Performance (OTP) Lifecycle
 **Tools:** Python (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`)
 
-An end-to-end operational analytics case study evaluating **12,171 scheduled flights** (`12,003` operated) across **14 airports** and **51 routes** during a low-cost carrier's first 14 months of commercial expansion (`Jan 2022 – Feb 2023`).
+An exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using IATA punctuality standards (D0 and D15), this study separates routine turnaround variance from severe irregular operations (IROPS >60 min) and benchmarks departure performance across major stations.
 
 ---
 
