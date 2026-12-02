@@ -133,18 +133,28 @@
 
 ---
 
-The following project is an exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using IATA punctuality standards (D0 and D15), this study separates routine turnaround variance from severe irregular operations (IROPS >60 min) and benchmarks departure performance across major stations, as shown in the visualization below.
-
-<img src="assets/images/otp_lifecycle_and_stations.png" alt="Monthly flight volume & OTP (D15) Chart" class="project-img">
+The following project is an exploratory and statistical audit of **12,171 scheduled flights** (`12,003` operated) across **14 months of network** ramp-up and peak-season operations. Using Python, we prepared the LCC airline dataset for operational analysis through some transformations to create the final Data Frame for the analysis. 
 
 ---
 
-### What the data shows
-* **High completion, concentrated tail risk:** While completion factor reached **98.62%** and median departure delay sat at **0.0 minutes**, severe IROPS outliers pulled mean delay to **19.05 minutes** (CV: 344.13%).
+### Key takeaway from Descriptive Statistics
+
+* **Departure Delays (Blockoffdiff):** While the median delay is 0.00 minutes and the middle 50% of operations fall within a tight 20-minute IQR (-4 to 16 minutes), **the mean is pulled up to 19.05 minutes.** Couple with an extreme CV of 344,13% (and a max delay of 1,568 minutes), this confirms a heavily right-skewed distribution driven by severe operational outliers.
 
 <img src="assets/images/Histogram Blockoffdiff.png" alt="Histogram Blockoffdiff Chart" class="project-img">
 
-* **Dispersion & Outlier Diagnostics:** Paired histograms, boxplots, and non-parametric metrics (`Median: 0.00 min`, `IQR: 20.00 min`, `Std Dev: 65.56 min`) to separate normal turnaround performance from extreme irregular operations (IROPS) tails.
+* **Passenger Load (PAX):** Load factors are relatively stable (CV of 20.78%), with the middle 50% of flights carrying between 138 and 164 passengers against a fleet capacity of 180. However, low load and zero-passenger positioning flights pull the mean (145.14) below the median (154.14), resulting in a moderately left-skewed distribution.
+
+<img src="assets/images/Histogram PAX.png" alt="Histogram Blockoffdiff Chart" class="project-img">
+
+
+---
+
+### What the data shows:
+
+* **Growth vs. punctuality trade-off:** Monthly passenger volume scaled from under 4,000 in early ramp-up to over 225,000 at peak, exposing D15 punctuality drops during high-utilization holiday windows.
+
+<img src="assets/images/Total PAX Carried per Day of Operation.png" alt="Total PAX Carried per Day of Operation" class="project-img">
 
 * **Feature Engineering & ML Preparation:** Discretized departure and arrival timestamps into 60-minute hub congestion waves, audited station-level divergence across primary hubs, and exported a cleaned, structured dataset (`df_ml`) ready for statistical modeling and machine learning.
 
