@@ -178,4 +178,9 @@ As the airline’s primary hub, BOG and MDE record an OTP D15 of 74.8% and 79.7%
 
 <img src="assets/images/Load Factor per Day of Operation.png" alt="Load Factor per Day of Operation" class="project-img">
 
+---
+
+This concludes the **descriptive statistical audit**, culminating in a structured DataFrame prepared for the next phase: feature scaling of numerical variables and building a modeling-ready dataset for machine learning.
+
+---
 👉 **[View Part 1 Jupyter Notebook (`01_airline-otp-analytics.ipynb`)](https://github.com/diegojaimes0306-bit/python-projects/blob/main/01_airline-otp-analytics.ipynb)**
