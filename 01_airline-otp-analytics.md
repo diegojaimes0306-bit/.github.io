@@ -147,6 +147,11 @@ The following project is an exploratory and statistical audit of **12,171 schedu
 
 <img src="assets/images/Histogram PAX.png" alt="Histogram Blockoffdiff Chart" class="project-img">
 
+* **Departure Delay and Passenger Distribution by Station:** In this section, we examine operational performance across each station in the airline’s network. To ensure statistical relevance, the analysis only includes stations with more than 30 operated flights, narrowing the scope to 10 core airports.
+As the airline’s primary hub, BOG and MDE record an OTP D15 of 74.8% and 79.7% respectively. Their main delays sit at approximately 20 and 14 minutes, indicating operational bottlenecks at both hubs that must be addressed to improve overall network punctuality. The figure below compares OTP D15 and passenger distribution across these 10 major stations.
+
+<img src="assets/images/DLY_Dist and PAX by departure station.png" alt="DLY_Dist and PAX by departure station" class="project-img">
+
 ---
 
 ### What the data shows:
