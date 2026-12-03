@@ -147,7 +147,6 @@ The following project is an exploratory and statistical audit of **12,171 schedu
 
 <img src="assets/images/Histogram PAX.png" alt="Histogram Blockoffdiff Chart" class="project-img">
 
-
 ---
 
 ### What the data shows:
@@ -155,6 +154,8 @@ The following project is an exploratory and statistical audit of **12,171 schedu
 * **Growth vs. punctuality trade-off:** Monthly passenger volume scaled from under 4,000 in early ramp-up to over 225,000 at peak, exposing D15 punctuality drops during high-utilization holiday windows.
 
 <img src="assets/images/Total PAX Carried per Day of Operation.png" alt="Total PAX Carried per Day of Operation" class="project-img">
+
+<img src="assets/images/On Time Performance (D15).png" alt="On Time Performance (D15).png" class="project-img">
 
 * **Feature Engineering & ML Preparation:** Discretized departure and arrival timestamps into 60-minute hub congestion waves, audited station-level divergence across primary hubs, and exported a cleaned, structured dataset (`df_ml`) ready for statistical modeling and machine learning.
 
