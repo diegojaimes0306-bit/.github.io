@@ -109,7 +109,7 @@
 
 <div class="kpi-grid">
   <div class="kpi-card">
-    <span class="kpi-number">9+ Years</span>
+    <span class="kpi-number">8+ Years</span>
     <span class="kpi-label">Operations & Analytics Leadership</span>
   </div>
   <div class="kpi-card">
