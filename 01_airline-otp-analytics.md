@@ -151,6 +151,8 @@ The following project is an exploratory and statistical audit of **12,171 schedu
 | **Min** | -245.00 | 0.00 | 0.00% |
 | **Max** | 1,568.00 | 180.00 | 100.00% |
 
+---
+
 * **Departure Delays (Blockoffdiff):** While the median delay is 0.00 minutes and the middle 50% of operations fall within a tight 20-minute IQR (-4 to 16 minutes), **the mean is pulled up to 19.05 minutes.** Couple with an extreme CV of 344,13% (and a max delay of 1,568 minutes), this confirms a heavily right-skewed distribution driven by severe operational outliers.
 
 <img src="assets/images/Histogram Blockoffdiff.png" alt="Histogram Blockoffdiff Chart" class="project-img">
