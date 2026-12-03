@@ -139,6 +139,18 @@ The following project is an exploratory and statistical audit of **12,171 schedu
 
 ### Key takeaway from Descriptive Statistics
 
+| Statistic | Blockoffdiff (min) | Passengers (Pax) | Load Factor (%) |
+| :--- | :---: | :---: | :---: |
+| **Mean** | 19.05 | 145.14 | 80.63% |
+| **Median** | 0.00 | 154.00 | 85.56% |
+| **Std Dev ($S$)** | 65.56 | 30.16 | 16.76% |
+| **Q25 (25th)** | -4.00 | 138.00 | 76.67% |
+| **Q75 (75th)** | 16.00 | 164.00 | 91.11% |
+| **IQR** | 20.00 | 26.00 | 14.44% |
+| **CV (%)** | 344.13% | 20.78% | 20.78% |
+| **Min** | -245.00 | 0.00 | 0.00% |
+| **Max** | 1,568.00 | 180.00 | 100.00% |
+
 * **Departure Delays (Blockoffdiff):** While the median delay is 0.00 minutes and the middle 50% of operations fall within a tight 20-minute IQR (-4 to 16 minutes), **the mean is pulled up to 19.05 minutes.** Couple with an extreme CV of 344,13% (and a max delay of 1,568 minutes), this confirms a heavily right-skewed distribution driven by severe operational outliers.
 
 <img src="assets/images/Histogram Blockoffdiff.png" alt="Histogram Blockoffdiff Chart" class="project-img">
@@ -156,12 +168,14 @@ As the airline’s primary hub, BOG and MDE record an OTP D15 of 74.8% and 79.7%
 
 ### What the data shows:
 
-* **Growth vs. punctuality trade-off:** Monthly passenger volume scaled from under 4,000 in early ramp-up to over 225,000 at peak, exposing D15 punctuality drops during high-utilization holiday windows.
+* **Growth vs. punctuality trade-off:** Monthly passenger volume scaled from under 4,000 in early ramp-up to over 225,000 at peak. Nevertheless, during the months when flights and passengers were at their highest, the airline struggled to maintain operational efficiency, causing OTP D15 punctuality to drop during high-utilization holiday windows.
 
 <img src="assets/images/Total PAX Carried per Day of Operation.png" alt="Total PAX Carried per Day of Operation" class="project-img">
 
 <img src="assets/images/On Time Performance (D15).png" alt="On Time Performance (D15).png" class="project-img">
 
-* **Feature Engineering & ML Preparation:** Discretized departure and arrival timestamps into 60-minute hub congestion waves, audited station-level divergence across primary hubs, and exported a cleaned, structured dataset (`df_ml`) ready for statistical modeling and machine learning.
+* **-	Load Factor per day behavior:** The figure below shows that during the first months of the airline’s operation; the load factor was highly variable. As the airline established its market footprint in the country and completed its fleet; flights frequently took off with empty seats until July 2022 when occupancy stabilized between 80 to 90%. Load factor eventually peaked in the first months of 2023 where it surpassed 90% occupancy.
+
+<img src="assets/images/Load Factor per Day of Operation.png" alt="Load Factor per Day of Operation" class="project-img">
 
 👉 **[View Part 1 Jupyter Notebook (`01_airline-otp-analytics.ipynb`)](https://github.com/diegojaimes0306-bit/python-projects/blob/main/01_airline-otp-analytics.ipynb)**
