@@ -131,15 +131,15 @@
 <div class="pillars-grid">
   <div class="pillar-card">
     <h3>Data Analytics & Modeling</h3>
-    <p>Exploratory data analysis, statistical inference, dimensionality reduction (PCA), and predictive modeling in Python and SQL to uncover root causes and forecast operational bottlenecks.</p>
+    <p>Turn raw, high-frequency operational data into root-cause diagnostics and predictive models using <strong>Python</strong>, <strong>SQL</strong>, and <strong>statistical analysis</strong>—uncovering hidden bottlenecks before they disrupt performance.</p>
   </div>
   <div class="pillar-card">
     <h3>BI & Executive KPIs</h3>
-    <p>Design of automated Power BI dashboards and KPI architectures that translate complex, high-frequency operational logs into clear decision-support visuals for leadership teams.</p>
+    <p>Design automated <strong>Power BI</strong> dashboards and end-to-end <strong>KPI architectures</strong> from scratch, giving leadership teams real-time visibility and actionable insights to steer daily operations.</p>
   </div>
   <div class="pillar-card">
     <h3>Process Automation & Lean</h3>
-    <p>Custom workflow applications built with Microsoft Power Platform and Google AppSheet, backed by Lean Six Sigma methodologies to eliminate manual reporting and turnaround delays.</p>
+    <p>Standardize workflows and eliminate manual bottlenecks by building custom operational apps and automations with <strong>Microsoft Power Platform</strong> and <strong>Google AppSheet</strong>, grounded in <strong>Lean Six Sigma</strong>.</p>
   </div>
 </div>
 
@@ -173,16 +173,26 @@
 
 ## Executive Profile & Credentials
 
-Data & Operations Analyst combining an **M.Sc. in Operations Management** and an **Aeronautical Engineering** degree with hands-on leadership across airline hub control (Avianca), airport innovation (OPAIN), multi-station operations (Ultra Air, Wingo), and analytics consulting (BICTUS). I bridge high-pressure operational judgment with technical execution to build scalable, data-driven systems across any industry.
+Data & Operations Analyst with **8+ years of experience** turning high-pressure, complex operations into efficient, data-driven systems.
 
-* **Education:** M.Sc. in Operations Management & Specialist in Production and Operations Management (Universidad de la Sabana) • B.Sc. in Aeronautical Engineering (Universidad de San Buenaventura)
+Holding an **M.Sc. in Operations Management** and a background in **Aeronautical Engineering**, I bridge operational leadership with technical execution. Across roles leading airline hub control (**Avianca**), airport operations and innovation (**OPAIN**), multi-station scaling (**Ultra Air**, **Wingo**), and BI consulting (**BICTUS**), I have specialized in eliminating bottlenecks, standardizing workflows, and building automated decision-support tools from scratch.
+
+My focus is simple: translate raw operational data into clear KPIs, actionable insights, and scalable automation that drive measurable efficiency across any industry.
+
+### Core Stack & Methodologies
+* **Analytics & Data:** Python, SQL, Power BI, Statistical Modeling, Operations Research
+* **Automation & Apps:** Microsoft Power Platform (Power Apps, Power Automate), Google AppSheet
+* **Operations & Strategy:** Lean Six Sigma, KPI Architecture, Process Simulation, Disruption Management
+
+### Education & Credentials
+* **M.Sc. in Operations Management** & **Specialist in Production and Operations Management** — Universidad de la Sabana
+* **B.Sc. in Aeronautical Engineering** — Universidad de San Buenaventura
 * **Certifications:** Lean Six Sigma Yellow Belt • Foundations of Business Strategy (UVA Darden) • Airport Operations (CEA)
-* **Core Stack:** Python • SQL • Power BI • Power Platform (Power Apps, Power Automate) • Google AppSheet • Operations Research & Simulation
 
 ## Let's Work Together
 
 <div class="cta-box">
-  <strong>Open to Global Opportunities & Consulting Engagements</strong><br>
-  Available for full-time roles in <strong>Data Analytics, Business Intelligence, or Operations Solution Consulting</strong> (open to immediate relocation to <strong>Dubai or Madrid</strong> and up to 50% travel), as well as freelance BI and process automation projects.<br><br>
-  <strong>Connect:</strong> <a href="https://www.linkedin.com/in/diegoenriquejaimes/?locale=en-US">LinkedIn</a> • <a href="https://github.com/diegojaimes0306-bit">GitHub</a> • Based in Bogotá, Colombia
+  <strong>Open to Global Opportunities & Strategic Projects</strong><br>
+Whether you are strengthening a <strong>Data Analytics</strong>, <strong>Business Intelligence</strong>, or <strong>Operations Strategy</strong> team—or need to automate workflows and translate complex data into clear KPIs—I’d be glad to connect. Based in Bogotá and open to international opportunities, including <strong>Dubai</strong> and <strong>Madrid</strong>.<br><br>
+  <strong>Connect:</strong> <a href="https://www.linkedin.com/in/diegoenriquejaimes/?locale=en-US">LinkedIn</a> • <a href="https://github.com/diegojaimes0306-bit">GitHub</a>
 </div>
